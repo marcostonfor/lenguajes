@@ -1,0 +1,26 @@
+
+
+main {
+    padding: 0 5rem;
+    padding-top: 20.5rem;
+    display: flex;
+    align-items: baseline;
+    justify-content: stretch;
+    gap: 2rem;
+}
+
+.lenguajes-content {
+    padding: 0 5rem;
+    width: 60%;
+    padding-top: 18.5rem;
+    border: 0.2vw solid black;
+}
+
+.navegacion {
+    width: 30%;
+    border: 0.1vw solid black;
+}
+
+.caja-markdown {
+    width: 100%;
+}

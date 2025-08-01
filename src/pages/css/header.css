@@ -1,0 +1,30 @@
+header {
+    position: relative;
+    width: 85%;
+    height: auto;
+    max-height: 12vh;
+    margin: 2rem auto;
+}
+
+#encabezado-principal {
+    background-image: url('../images/icono-iniciate.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#encabezado-principal figure {
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap: 12rem;
+}
+
+#encabezado-principal figure figcaption {
+    background-color: hsla(208, 100%, 97%, 0.281);
+    color: navy;
+    padding: 2rem;
+    border-radius: 1vw;
+}

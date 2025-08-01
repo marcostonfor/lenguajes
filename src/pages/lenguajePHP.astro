@@ -1,0 +1,22 @@
+---
+import Header from "./layouts/Header.astro";
+import Mainphp from "./layouts/Mainphp.astro";
+import "./css/index.css";
+
+const pageTitle = "BLOG | PHP";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{pageTitle}</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.8.1/github-markdown-dark.min.css" integrity="sha512-OtEVQKlou4M/GacGwvUl27uo+XNyHfUlMP/furdKClgpkU++3SepORomgRC1uV7qjJ5fnV8ENVt2qXkR8enD1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <Header />
+   
+    <Mainphp />
+</body>
+</html>

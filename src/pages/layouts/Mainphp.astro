@@ -1,0 +1,15 @@
+---
+import "../css/index.css";
+import { Content as Indexphp } from "../MD/php/php.md";
+export const partial = true;
+import Navegacion from "../js/menu/navegacion";
+const nav = new Navegacion("php");
+const innerMenu = nav.scanner();
+---
+
+<main>
+    <aside class="navegacion" set:html={innerMenu}></aside>
+    <section class="lenguajes-content markdown-body">
+        <Indexphp class="caja-markdown" />
+    </section>
+</main>
